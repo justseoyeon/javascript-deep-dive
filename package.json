@@ -1,0 +1,13 @@
+{
+  "name": "javascript-deep-dive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JavaScript 엔진과 런타임 내부 동작 원리 학습 및 실습 검증 저장소",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

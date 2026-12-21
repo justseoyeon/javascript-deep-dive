@@ -1,0 +1,34 @@
+# 학습 진행 상태 (JavaScript Deep Dive)
+
+## 상태 기준
+
+- **Not Started**: 학습 전
+- **Learning**: 개념 학습 중
+- **Practicing**: 실습 진행 중
+- **Reviewing**: 복습 필요
+- **Completed**: 개념 이해와 실습 검증 완료
+
+> 문서를 정리했다는 이유만으로 `Completed` 처리하지 않으며, 이해도 확인과 실습 검증을 기준으로 갱신합니다.
+
+## 진행 현황
+
+| 디렉터리 | 주제 | 상태 | 비고 |
+| --- | --- | --- | --- |
+| `01-engine-and-runtime/` | JavaScript 엔진과 런타임 | Learning | JavaScript Runtime 1차 학습 완료 (문서화/실습 예정) |
+| `02-execution-context/` | 실행 컨텍스트 | Not Started | |
+| `03-scope-and-closure/` | 스코프와 클로저 | Not Started | |
+| `04-hoisting/` | 호이스팅 | Not Started | |
+| `05-this-binding/` | `this` 바인딩 | Not Started | |
+| `06-prototype-and-inheritance/` | 프로토타입과 상속 | Not Started | |
+| `07-primitive-and-reference/` | 원시 값과 참조 값 | Not Started | |
+| `08-memory-and-gc/` | 메모리 관리와 가비지 컬렉션 | Not Started | |
+| `09-call-stack/` | 콜 스택 | Not Started | |
+| `10-event-loop/` | 이벤트 루프 | Learning | Event Loop, Main Thread 1차 학습 완료 (문서화/실습 예정) |
+| `11-task-and-microtask-queue/` | Task Queue와 Microtask Queue | Learning | Task Queue, Microtask Queue 1차 학습 완료 (문서화/실습 예정) |
+| `12-promise/` | Promise | Learning | Promise 기초 1차 학습 완료 (문서화/실습 예정) |
+| `13-async-await/` | `async` / `await` | Learning | `async`/`await` 기초 1차 학습 완료 (문서화/실습 예정) |
+| `14-asynchronous-programming/` | 비동기 처리 | Not Started | |
+| `15-web-worker/` | Web Worker | Learning | Web Worker 1차 학습 완료 (문서화/실습 예정) |
+| `16-module-system/` | 모듈 시스템 | Not Started | |
+| `17-iterator-and-generator/` | 이터레이터와 제너레이터 | Not Started | |
+| `18-error-handling/` | 에러 처리 | Not Started | |
