@@ -18,7 +18,7 @@
 | `02-execution-context/` | 실행 컨텍스트 | Completed | 콜 스택 push/pop, 생성·실행 단계(var/let/함수 선언문) 실습 및 문서화 완료 |
 | `03-scope-and-closure/` | 스코프와 클로저 | Completed | 렉시컬 스코프, 클로저 상태 유지, 반복문 var/let 차이 실습 및 문서화 완료 |
 | `04-hoisting/` | 호이스팅 | Completed | 함수 선언문/표현식 호이스팅, TDZ 섀도잉 실습 및 문서화 완료 |
-| `05-this-binding/` | `this` 바인딩 | Not Started | |
+| `05-this-binding/` | `this` 바인딩 | Completed | 호출 패턴별 this, call/apply/bind, 화살표 함수 콜백 this 실습 및 문서화 완료 |
 | `06-prototype-and-inheritance/` | 프로토타입과 상속 | Not Started | |
 | `07-primitive-and-reference/` | 원시 값과 참조 값 | Not Started | |
 | `08-memory-and-gc/` | 메모리 관리와 가비지 컬렉션 | Not Started | |
