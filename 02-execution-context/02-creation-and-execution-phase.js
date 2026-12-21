@@ -8,7 +8,7 @@ console.log("var 선언 전:", varValue);
 try {
   console.log("let 선언 전:", letValue);
 } catch (error) {
-  console.log("let 선언 전 에러:", error.name, "-", error.message);
+  console.log("let 선언 전 에러:", error.name, "-", error.message); // Cannot access 'letValue' before initialization
 }
 
 var varValue = "var 할당됨";
