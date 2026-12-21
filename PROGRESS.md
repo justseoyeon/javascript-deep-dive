@@ -15,7 +15,7 @@
 | 디렉터리 | 주제 | 상태 | 비고 |
 | --- | --- | --- | --- |
 | `01-engine-and-runtime/` | JavaScript 엔진과 런타임 | Completed | 엔진/런타임 구분, 파싱·런타임 에러 비교 실습 및 문서화 완료 |
-| `02-execution-context/` | 실행 컨텍스트 | Not Started | |
+| `02-execution-context/` | 실행 컨텍스트 | Completed | 콜 스택 push/pop, 생성·실행 단계(var/let/함수 선언문) 실습 및 문서화 완료 |
 | `03-scope-and-closure/` | 스코프와 클로저 | Not Started | |
 | `04-hoisting/` | 호이스팅 | Not Started | |
 | `05-this-binding/` | `this` 바인딩 | Not Started | |
