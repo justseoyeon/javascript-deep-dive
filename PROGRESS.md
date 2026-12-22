@@ -20,7 +20,7 @@
 | `04-hoisting/` | 호이스팅 | Completed | 함수 선언문/표현식 호이스팅, TDZ 섀도잉 실습 및 문서화 완료 |
 | `05-this-binding/` | `this` 바인딩 | Completed | 호출 패턴별 this, call/apply/bind, 화살표 함수 콜백 this 실습 및 문서화 완료 |
 | `06-prototype-and-inheritance/` | 프로토타입과 상속 | Completed | 프로토타입 체인, 메서드 공유, class/extends 내부 프로토타입 실습 및 문서화 완료 |
-| `07-primitive-and-reference/` | 원시 값과 참조 값 | Not Started | |
+| `07-primitive-and-reference/` | 원시 값과 참조 값 | Completed | 값 복사/참조 공유, Object.is, 얕은/깊은 복사(structuredClone) 실습 및 문서화 완료 |
 | `08-memory-and-gc/` | 메모리 관리와 가비지 컬렉션 | Not Started | |
 | `09-call-stack/` | 콜 스택 | Not Started | |
 | `10-event-loop/` | 이벤트 루프 | Learning | Event Loop, Main Thread 1차 학습 완료 (문서화/실습 예정) |
