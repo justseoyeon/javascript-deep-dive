@@ -3,7 +3,8 @@ const timer = {
   startWithRegular() {
     setTimeout(function () {
       // 일반 함수 콜백은 호출 시점의 this를 새로 결정해 timer를 잃어버림
-      console.log("일반 함수 콜백 this.name:", this?.name);
+      console.log("일반 함수 콜백 this.name:", this?.name); // this가 timer임. 
+      console.log(this)
     }, 0);
   },
   startWithArrow() {
